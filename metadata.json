@@ -1,0 +1,7 @@
+{
+  "name": "Game Turbo: PUBG Optimizer",
+  "description": "Professional PUBG Mobile game booster, ping stabilizer, 90/120 FPS unlocker, RAM cleaner, and hardware HUD monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
